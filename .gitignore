@@ -1,0 +1,41 @@
+# Windows 系统特殊文件
+nul
+Thumbs.db
+Desktop.ini
+*~
+*.tmp
+*.bak
+*.swp
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Claude
+.claude/settings.local.json
+
+# 临时文件
+*.log
+*.tmp
+*.temp
+*.backup
+
+# 环境变量
+.env
+!.env.example
